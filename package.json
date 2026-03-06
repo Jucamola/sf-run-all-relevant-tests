@@ -5,7 +5,9 @@
   "dependencies": {
     "@oclif/core": "^4",
     "@salesforce/core": "^8",
-    "@salesforce/sf-plugins-core": "^12"
+    "@salesforce/sf-plugins-core": "^12",
+    "@salesforce/source-deploy-retrieve": "^12.31.16",
+    "@salesforce/source-tracking": "^7.8.4"
   },
   "devDependencies": {
     "@oclif/plugin-command-snapshot": "^5.1.9",
