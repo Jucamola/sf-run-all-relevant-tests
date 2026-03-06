@@ -43,8 +43,18 @@
       "@oclif/plugin-help"
     ],
     "topics": {
-      "hello": {
-        "description": "Commands to say hello."
+      "project": {
+        "description": "description for project",
+        "subtopics": {
+          "list": {
+            "description": "description for project.list",
+            "subtopics": {
+              "relevant": {
+                "description": "description for project.list.relevant"
+              }
+            }
+          }
+        }
       }
     },
     "flexibleTaxonomy": true
